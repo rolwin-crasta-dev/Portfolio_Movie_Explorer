@@ -1,16 +1,55 @@
-# React + Vite
+# Portfolio Card & Movie Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React mini-project that combines a portfolio-style profile card with a movie explorer interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Switch between the portfolio card and movie explorer views.
+- Search the provided movie collection by title.
+- Add and remove movies from a favourites list.
+- Display the number of saved favourites.
+- Show a helpful empty state when a search has no matches or no favourites have been selected.
+- Render movie cards from a local JavaScript data array.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript (ES modules)
+- React component composition and props
+- React state with `useState`
+- Vite
 
-## Expanding the Oxlint configuration
+## Run Locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/rolwin-crasta-dev/Portfolio_Movie_Explorer.git
+   cd Portfolio_Movie_Explorer
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Open the local URL printed by Vite in your terminal.
+
+## Production Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Data Note
+
+The current movie collection is stored locally in the project. A live movie database API is not integrated.
+
+## Repository
+
+[View source code](https://github.com/rolwin-crasta-dev/Portfolio_Movie_Explorer)
