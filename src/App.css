@@ -1,0 +1,288 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, sans-serif;
+}
+
+body {
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+.app-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.app-header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+}
+
+.tab-nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.tab-btn {
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.tab-btn.active {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
+
+/* Part A: Portfolio Styles */
+.portfolio-card {
+  max-width: 440px;
+  margin: 0 auto;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: background 0.3s, color 0.3s;
+}
+
+.portfolio-card.light-theme {
+  background: #ffffff;
+  color: #222222;
+}
+
+.portfolio-card.dark-theme {
+  background: #1f2937;
+  color: #f3f4f6;
+}
+
+.card-header-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
+
+.profile-image-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #2563eb;
+}
+
+.profile-info {
+  text-align: center;
+  margin: 16px 0;
+}
+
+.profile-title {
+  color: #6b7280;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.portfolio-card.dark-theme .profile-title {
+  color: #9ca3af;
+}
+
+.profile-bio {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.skills-container {
+  margin: 16px 0;
+}
+
+.badge-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.badge {
+  background: #e0e7ff;
+  color: #3730a3;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  border-radius: 999px;
+  font-weight: 500;
+}
+
+.portfolio-card.dark-theme .badge {
+  background: #374151;
+  color: #93c5fd;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.875rem;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  padding: 6px 12px;
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.btn-toggle {
+  padding: 6px 12px;
+  background: #4b5563;
+  color: #fff;
+}
+
+.btn-like {
+  flex: 1;
+  padding: 10px;
+  background: #ef4444;
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn-alert {
+  flex: 1;
+  padding: 10px;
+  background: #10b981;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Part B: Movie Explorer Styles */
+.search-bar-container {
+  display: flex;
+  gap: 8px;
+  max-width: 500px;
+  margin: 0 auto 28px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.btn-reset {
+  padding: 10px 16px;
+  background: #6b7280;
+  color: #fff;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 18px;
+  margin-top: 14px;
+}
+
+.movie-card {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.movie-poster {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.movie-details {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.movie-title {
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.movie-meta {
+  color: #6b7280;
+  font-size: 0.8rem;
+}
+
+.movie-rating {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+.btn-fav {
+  margin-top: auto;
+  padding: 8px;
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.btn-fav.is-fav {
+  background: #fef08a;
+  color: #854d0e;
+  border-color: #facc15;
+}
+
+.message-box {
+  padding: 18px;
+  background: #fff;
+  border-radius: 8px;
+  text-align: center;
+  color: #6b7280;
+  margin-top: 12px;
+}
+
+.favourites-section {
+  margin-top: 40px;
+}
+
+/* Responsiveness */
+@media (max-width: 600px) {
+  .movie-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-actions {
+    flex-direction: column;
+  }
+}
